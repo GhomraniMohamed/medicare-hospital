@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MEDICARE HOSPITAL | Your Health, Our Priority</title>
+  <meta name="description" content="Medicare Hospital: specialist doctors, 20+ medical departments and 24/7 emergency care.">
+  <link rel="icon" href="images/logo.svg">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700&family=Newsreader:opsz,wght@6..72,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="loader" id="loader" aria-hidden="true"></div>
+
+<div class="alert"><p class="wrap">Emergency care is open 24 hours <a href="tel:+16175550110">Call +1 617 555 0110</a></p></div>
+<header class="header">
+  <nav class="nav wrap" aria-label="Main">
+    <a href="#home" class="logo"><img src="images/logo.svg" alt="" width="40" height="40"><span>MEDICARE HOSPITAL<small>Your Health, Our Priority</small></span></a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="menu">Menu</button>
+    <ul class="menu" id="menu">
+      <li><a href="#home">Home</a></li><li><a href="#about">About Us</a></li><li><a href="#departments">Departments</a></li><li><a href="#doctors">Doctors</a></li><li><a href="#services">Services</a></li><li><a href="#appointments">Appointments</a></li><li><a href="#contact">Contact</a></li><li><a class="btn" href="#appointments">Book visit</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero" id="home">
+    <div class="wrap">
+      <h1>Advanced Healthcare for a Better Tomorrow</h1>
+      <p>Specialists, modern diagnostics and round-the-clock emergency teams under one roof, with care that is explained clearly at every step.</p>
+      <div class="actions"><a class="btn" href="#appointments">Book an Appointment</a><a class="btn alt" href="#departments">Our Departments</a></div>
+      <form class="finder" id="finder"><label>Which care do you need?<select id="finderDept" required></select></label><button class="btn">Start booking</button></form>
+      <svg class="ecg" viewBox="0 0 600 60" aria-hidden="true"><path pathLength="1" d="M0 30H170l12-12 14 30 18-44 18 50 12-24h120l10-8 10 8h216"/></svg>
+    </div>
+  </section>
+
+  <dl class="stats wrap">
+    <div><dd data-count="150" data-suffix="+">150+</dd><dt>Expert Doctors</dt></div>
+    <div><dd data-count="20" data-suffix="+">20+</dd><dt>Medical Departments</dt></div>
+    <div><dd data-count="10000" data-suffix="+">10,000+</dd><dt>Happy Patients</dt></div>
+    <div><dd data-count="24" data-suffix="/7">24/7</dd><dt>Emergency Care</dt></div>
+  </dl>
+
+  <section class="section wrap split" id="about">
+    <img class="reveal" src="https://images.unsplash.com/photo-1586773860418-d37222d8fce3?w=900&q=70" alt="Hospital building exterior" loading="lazy">
+    <div class="reveal">
+      <h2>About our hospital</h2>
+      <p>Medicare Hospital brings together consultants, nurses and technicians who plan care as one team, from first check-up to recovery.</p>
+      <h3>Our mission</h3><p>To provide safe, compassionate and evidence-based care to every patient.</p>
+      <h3>Our vision</h3><p>To be a hospital that families trust for generations.</p>
+      <h3>Why choose us</h3>
+      <ul class="ticks"><li>Coordinated specialist teams</li><li>On-site laboratory and imaging</li><li>Clear explanations and patient support</li><li>Emergency care day and night</li></ul>
+    </div>
+  </section>
+
+  <section class="section tint" id="departments">
+    <div class="wrap">
+      <h2>Medical departments</h2>
+      <input type="search" id="search" placeholder="Search departments or conditions, such as heart or skin" aria-label="Search departments">
+      <div class="filters" id="deptFilters" role="group" aria-label="Filter departments"></div>
+      <div class="grid" id="deptGrid"></div>
+      <p id="noResults" role="status" hidden>No department matches. Try another word or choose All.</p>
+      <noscript>Please enable JavaScript to view departments and doctors.</noscript>
+    </div>
+  </section>
+
+  <section class="section wrap" id="doctors">
+    <h2>Our doctors</h2>
+    <div class="filters" id="docFilters" role="group" aria-label="Filter doctors by specialty"></div>
+    <div class="grid" id="docGrid" aria-live="polite"></div>
+  </section>
+
+  <section class="section tint" id="services">
+    <div class="wrap">
+      <h2>Medical services</h2>
+      <div class="grid services">
+        <article class="reveal"><h3>Emergency Services (24/7)</h3><p>Immediate assessment and treatment for urgent illness and injury.</p></article>
+        <article class="reveal"><h3>Laboratory Testing</h3><p>Blood, urine and pathology tests with results reviewed by clinicians.</p></article>
+        <article class="reveal"><h3>Medical Imaging</h3><p>X-ray, ultrasound, CT and MRI reported by radiologists.</p></article>
+        <article class="reveal"><h3>Surgical Services</h3><p>Planned and emergency surgery with dedicated recovery care.</p></article>
+        <article class="reveal"><h3>Patient Care</h3><p>Attentive nursing, discharge planning and family guidance.</p></article>
+        <article class="reveal"><h3>Health Checkups</h3><p>Preventive screening packages tailored to age and risk.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section wrap split" id="appointments">
+    <div>
+      <h2>Request an appointment</h2>
+      <p class="notice"><strong>Demonstration only.</strong> No appointment is booked, and nothing you type is sent or stored. Please do not enter real medical information.</p>
+      <p>In an emergency, call your local emergency number. Do not use this form.</p>
+      <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=900&q=70" alt="Medical team at work" loading="lazy">
+    </div>
+    <form id="bookForm" class="panel" novalidate>
+      <label class="full">Form progress<progress id="progress" max="7" value="0"></progress></label>
+      <label>Patient name<input name="name" autocomplete="name" required minlength="2"></label>
+      <label>Email<input name="email" type="email" autocomplete="email" required></label>
+      <label>Phone number<input name="phone" type="tel" autocomplete="tel" required pattern="\+?[0-9 \(\)\-]{8,20}"></label>
+      <label>Department<select name="department" required></select></label>
+      <label>Doctor<select name="doctor" required></select></label>
+      <label>Appointment date<input name="date" type="date" required></label>
+      <label>Appointment time<select name="time" required><option value="">Select a time</option><option>09:00</option><option>10:30</option><option>12:00</option><option>14:00</option><option>15:30</option><option>17:00</option></select></label>
+      <label class="full">Additional message (optional)<textarea name="message" rows="4"></textarea></label>
+      <button class="btn full">Submit Appointment</button>
+      <p class="status full" role="status"></p>
+    </form>
+  </section>
+
+  <section class="section tint" id="testimonials">
+    <div class="wrap slider">
+      <h2>Patient stories</h2>
+      <p>Sample reviews for demonstration.</p>
+      <div class="viewport"><div class="track" id="track">
+        <figure><p class="stars" aria-label="5 out of 5 stars">★★★★★</p><blockquote>The cardiology team explained every result in words I understood. I left feeling calm and prepared.</blockquote><figcaption>Nadia K.</figcaption></figure>
+        <figure><p class="stars" aria-label="5 out of 5 stars">★★★★★</p><blockquote>Our daughter was nervous, and the pediatric nurses were patient and kind from start to finish.</blockquote><figcaption>Thomas R.</figcaption></figure>
+        <figure><p class="stars" aria-label="4 out of 5 stars">★★★★☆</p><blockquote>A short wait at reception, then very thorough care and a clear physiotherapy plan after surgery.</blockquote><figcaption>Amir S.</figcaption></figure>
+      </div></div>
+      <div id="dots" class="controls"></div>
+      <div class="controls"><button class="filter" id="prev">Previous</button><span id="count" aria-live="polite"></span><button class="filter" id="next">Next</button></div>
+    </div>
+  </section>
+
+  <section class="section wrap faq" id="faq">
+    <h2>Before your visit</h2><details name="faq"><summary>Do I need a referral?</summary><p>Most outpatient clinics accept direct requests. Some insurers require a referral, so check your policy first.</p></details><details name="faq"><summary>What should I bring?</summary><p>A photo ID, insurance details, previous reports and a list of your current medicines.</p></details><details name="faq"><summary>Can I change an appointment?</summary><p>Call the hospital at least 24 hours ahead and the team will find another time.</p></details>
+  </section>
+
+  <section class="section wrap split" id="contact">
+    <div>
+      <h2>Contact us</h2>
+      <address>120 Harbor Health Avenue, Boston, MA 02110<br>Phone: <a href="tel:+16175550110">+1 617 555 0110</a><br>Email: <a href="mailto:care@medicare.example">care@medicare.example</a></address>
+      <p><strong>Working hours</strong><br>Outpatients: Monday to Saturday, 8:00 to 20:00<br>Emergency: 24 hours, every day</p>
+      <iframe title="Hospital location map" src="https://www.google.com/maps?q=Boston+MA+02110&output=embed" loading="lazy"></iframe>
+    </div>
+    <form id="contactForm" class="panel" novalidate>
+      <label class="full">Your name<input name="name" autocomplete="name" required minlength="2"></label>
+      <label class="full">Email<input name="email" type="email" autocomplete="email" required></label>
+      <label class="full">Message<textarea name="message" rows="5" required minlength="10"></textarea></label>
+      <p class="full notice">Demonstration form: messages are not sent or stored.</p>
+      <button class="btn full">Send Message</button>
+      <p class="status full" role="status"></p>
+    </form>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap cols">
+    <div><h3>MEDICARE HOSPITAL</h3><p>Your Health, Our Priority. Specialist, preventive and emergency care for every age.</p></div>
+    <nav aria-label="Quick links"><h3>Quick links</h3><a href="#about">About Us</a><a href="#doctors">Doctors</a><a href="#services">Services</a><a href="#appointments">Appointments</a></nav>
+    <nav aria-label="Departments"><h3>Departments</h3><a href="#departments" data-open="Cardiology">Cardiology</a><a href="#departments" data-open="Neurology">Neurology</a><a href="#departments" data-open="Pediatrics">Pediatrics</a><a href="#departments" data-open="Orthopedics">Orthopedics</a></nav>
+    <div><h3>Contact</h3><a href="tel:+16175550110">+1 617 555 0110</a><a href="mailto:care@medicare.example">care@medicare.example</a>
+      <p class="social"><a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook">f</a><a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn">in</a><a href="https://x.com/" target="_blank" rel="noopener" aria-label="X">𝕏</a></p></div>
+  </div>
+  <p class="wrap">© <span id="year">2026</span> Medicare Hospital. Demonstration website.</p>
+</footer>
+
+<dialog id="dialog" aria-labelledby="dTitle"><h3 id="dTitle"></h3><p id="dText"></p><div class="actions"><button class="btn" id="dBook">Book in this department</button><button class="filter" id="dClose">Close</button></div></dialog>
+<button class="top" id="top" aria-label="Back to top">↑</button>
+</body>
+</html>
